@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+openl3
+numpy
+pinecone
+python-dotenv
+librosa
+soundfile

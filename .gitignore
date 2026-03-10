@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# Environment
+.env
+!.env.example
+
+# Data (large files — download via ./start.sh --index)
+data/
+fma_small.zip
+fma_metadata.zip
+fma_metadata/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+
+# macOS
+.DS_Store
